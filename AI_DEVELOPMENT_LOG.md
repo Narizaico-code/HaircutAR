@@ -1,4 +1,9 @@
 # AI Development Log - HaircutAR (Python)
+
+> ⚠️ **DEPRECADO (jubilado).** Este servicio en Python fue reemplazado por una
+> implementación de AR **100% en el navegador** dentro de `HaircutFiveFriendsFrontend`
+> (`/client/probar-corte`). Ver `README.md` para el detalle. El log de abajo es histórico.
+
 **Fecha:** 19 de Abril de 2026
 **Estado:** Motor AR y API base completados.
 
